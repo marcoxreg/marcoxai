@@ -163,7 +163,7 @@
 </footer>
 
 <script>
-const API_KEY = "AQ.Ab8RN6I_xjB4_uefi2Die-XghEHRE0YSfZiyuHlD2MdQl9fPjQ";
+const API_KEY =
 const LOGO_URL = "https://cdn.phototourl.com/anon/2026-12-05-d0d081b6-8f8d-470a-b717-ca6871ff8807.jpg";
 const MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.0-flash"];
 const MODEL_GAMBAR = "gemini-2.5-flash-image";
